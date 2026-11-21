@@ -206,7 +206,11 @@ For each story, assess:
 
 Recommend which stories to reprioritise or drop.
 ```
+## 3.6 - Use the use-case-spec skill to document [USE CASE] for https://github.com/KriRuo/torqvoice.
 
+Analyze the repository’s documentation and relevant code to ground the specification in existing behavior. Follow the skill’s format, naming, and validation instructions; distinguish verified behavior from assumptions and open questions.
+
+If the skill is unavailable, obtain its instructions and references from https://github.com/KriRuo/aise_tn/tree/main/.claude/skills/use-case-spec. If required inputs such as the use-case diagram are missing, ask me how to proceed rather than inventing IDs or requirements.
 ---
 
 ## 3.x — Devil's advocate (counter anchoring)
