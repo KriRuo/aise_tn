@@ -2,8 +2,16 @@
   "name": "Course environment",
   "build": { "dockerfile": "Dockerfile" },
   "remoteUser": "node",
-  "postCreateCommand": "playwright-cli install --skills=agents -g",
+  "postCreateCommand": "playwright-cli install --skills=agents -g && bash .devcontainer/install-aiup-core.sh",
   "customizations": {
+    "vscode": {
+      "settings": {
+        "chat.plugins.enabled": true,
+        "chat.pluginLocations": {
+          ".aiup/marketplace/aiup-core": true
+        }
+      }
+    },
     "codespaces": {
       "openFiles": ["README.md"]
     }
