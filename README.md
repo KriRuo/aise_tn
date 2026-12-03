@@ -11,6 +11,34 @@
 
 GitHub will provision a cloud-based development environment and open it in your browser.
 
+## AI Unified Process in GitHub Copilot
+
+New Codespaces download a pinned version of the complete
+[aiup-core plugin](https://github.com/AI-Unified-Process/marketplace/tree/main/aiup-core)
+and register it with GitHub Copilot in VS Code. Wait for the Codespace setup to
+finish, then start a new Copilot chat and check **Chat: Open Customizations** >
+**Plugins** for `aiup-core`. The existing course skills remain unchanged; when
+names overlap, select the skill from `aiup-core` in the customizations editor.
+
+Start the workflow with a product vision in `docs/vision.md`, then use skills
+such as `/requirements`, `/entity-model`, and `/use-case-diagram`. See the
+[getting started guide](https://github.com/AI-Unified-Process/marketplace/blob/main/docs/getting-started.md).
+Plugin support and local plugin registration are experimental in VS Code and
+may be restricted by your organization's settings.
+
+The complete plugin checkout is at `.aiup/marketplace/aiup-core` and is
+excluded from Git. Copilot supports the plugin's portable skills, but its
+Claude-specific sub-agent is not automatically registered as a Copilot agent.
+For coverage audits, point Copilot to
+`.aiup/marketplace/aiup-core/agents/uc-coverage-layered.md` as the checklist.
+Construction skills also require the appropriate separate layer plugins.
+
+To install the plugin in an existing Codespace, run
+`bash .devcontainer/install-aiup-core.sh`, then rebuild the container so the
+VS Code plugin settings are applied. To update the course version, change the
+revision in that script; an existing checkout at another revision is not
+overwritten.
+
 
 ## OpenCode
 
